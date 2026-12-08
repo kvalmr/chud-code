@@ -1,0 +1,68 @@
+# Third-Party Notices and Provenance
+
+Chud Code is an independently developed, MIT-licensed coding harness derived from
+[OpenCode](https://github.com/anomalyco/opencode), with experimental runtime and
+context-engineering features inspired by Pi and DeepSeek Harness.
+
+Chud Code is **not** affiliated with, sponsored by, or endorsed by OpenCode,
+Anomaly, Anthropic, DeepSeek, Google, OpenAI, or the authors of Pi.
+
+---
+
+## 1. Upstream OpenCode Attribution
+
+Chud Code derives from OpenCode (`https://github.com/anomalyco/opencode`) at
+commit `ebb8e752bbd471383cacfaba3c6f9a8ed9e2bb39` (v2.4.4), licensed under the
+MIT License:
+
+```text
+Copyright (c) 2025 opencode
+```
+
+See [LICENSE](./LICENSE) for the full MIT license text. This repository's history
+begins with a new root commit and does not include OpenCode's Git history or Chud
+Code's earlier development history. Original copyrights, applicable licenses and
+contributor attribution are preserved; see [CONTRIBUTORS.md](./CONTRIBUTORS.md).
+Much of Chud Code's source is OpenCode's.
+
+---
+
+## 2. Architectural Inspiration (No Copied Code or Added Dependencies)
+
+Chud Runtime (`packages/schema/src/chud-runtime.ts`, `packages/core/src/chud/*`,
+and `packages/core/src/plugin/chud-runtime.ts`) incorporates architectural ideas
+studied during clean-room engineering analysis of:
+
+- **Pi (`pi-coding-agent`)** — a minimal default tool set, tools offered on
+  demand, and context transforms as pure, non-throwing functions.
+- **DeepSeek Harness** — profiles as named compositions, session reports folded
+  from events, and a typed lifecycle-phase catalog.
+
+Ratcheted elision of stale tool outputs adapts OpenCode's own image-bounding
+technique (`boundImages`).
+
+No source code, prompts, assets, or third-party package dependencies were copied
+from Pi or DeepSeek Harness. All third-party runtime dependencies in `bun.lock`
+are inherited from the upstream OpenCode MIT dependency graph.
+
+---
+
+## 3. Portrait Artwork Provenance
+
+The character-cell Unicode Braille portrait in
+`packages/tui/src/chud/portrait.ts` (`full` 29×17, `compact` 19×11, `mini` 14×8)
+is a terminal-native Braille reconstruction of a Wojak/Chud internet meme parody
+composition used as the project's visual reference during development.
+
+- The raw raster reference image is **not** stored in or distributed with this
+  repository.
+- Internet meme derivatives typically have anonymous or unclear chain-of-title
+  provenance and cannot be assumed to be public-domain material; the repository's
+  MIT code license applies to original source code and does **not** grant
+  third-party rights over underlying meme characters or artwork.
+- Downstream redistributors, commercial packagers, or trademark users should
+  independently evaluate meme/parody redistribution rules in their jurisdiction,
+  switch to the separately preserved, 100% procedurally authored MIT-licensed
+  alternative in `packages/tui/src/chud/portrait-original.ts` (`python3 script/generate-chud-portrait.py --style original`),
+  or regenerate `packages/tui/src/chud/portrait.ts` from a commissioned or
+  CC0-licensed asset via `python3 script/generate-chud-portrait.py --from-image <path>`.

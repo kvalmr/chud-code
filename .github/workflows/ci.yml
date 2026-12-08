@@ -1,0 +1,27 @@
+name: Chud Code checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6
+        with:
+          bun-version: 1.4.4
+      - run: bun install --frozen-lockfile
+      - run: bun --bun run check
+      - run: bun run typecheck:tsc
+      - run: bun run test
+      # The runtime verifier checks release behavior (chud.db, standard tool set), so build on the rc channel.
+      # The local and dev channels turn experimental flags on by default; local also uses chud-local.db.
+      - run: CHUD_VERSION=0.2.0-dev CHUD_CHANNEL=rc bun run build
+      - run: python3 script/verify-chud-runtime.py
+      - run: CHUD_VERIFY_PROFILE=lean python3 script/verify-chud-runtime.py
+      - run: CHUD_VERIFY_PROFILE=experimental python3 script/verify-chud-runtime.py

@@ -1,0 +1,26 @@
+Diagnose and recover from the current build, test, or implementation failure in this repository.
+
+---
+
+Context / failure output supplied by the user:
+$ARGUMENTS
+
+---
+
+## Diagnostic Workflow
+
+1. **Inspect current repository state**
+   - Check `git status --short` and `git diff --stat` to identify recently modified files.
+   - If the user did not paste an error log, inspect the project manifest (`package.json`, `Cargo.toml`, `pyproject.toml`, `Makefile`, etc.) to identify the primary build, typecheck, and test commands.
+
+2. **Reproduce the failure**
+   - Run the relevant failing build, typecheck, lint, or test command directly so you observe the exact error output, exit code, and failing file/line numbers.
+
+3. **Isolate the root cause**
+   - Read the full source around every failing location and trace the underlying cause (type mismatch, missing import, broken invariant, regression from a recent diff, environment/dependency issue, or flaky assertion).
+   - Do not mask failures by disabling tests, weakening assertions, or suppressing type errors unless explicitly asked.
+
+4. **Report and fix**
+   - Summarize the exact root cause concisely with file and line references.
+   - If you are in a writable agent mode (such as Build), propose or apply the smallest clean fix and re-run the failing check to verify it passes.
+   - If you are in read-only Plan mode, provide a concrete step-by-step fix plan without modifying repository files.

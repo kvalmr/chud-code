@@ -1,0 +1,14 @@
+node_modules/
+.turbo/
+.cache/
+*.tsbuildinfo
+**/dist/
+**/dist-node/
+**/ts-dist/
+artifacts/
+release-artifacts/
+.env
+.env.local
+.DS_Store
+__pycache__/
+*.pyc

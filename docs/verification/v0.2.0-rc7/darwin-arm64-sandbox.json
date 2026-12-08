@@ -1,0 +1,636 @@
+{
+  "version": "chud v0.2.0-rc7",
+  "platform": "darwin",
+  "checks": [
+    {
+      "layout": "ordinary",
+      "profile": "classic",
+      "check": "run completed and probe executed",
+      "pass": true,
+      "detail": "exit=0 statuses=13"
+    },
+    {
+      "layout": "ordinary",
+      "profile": "classic",
+      "check": "workspace write allowed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "layout": "ordinary",
+      "profile": "classic",
+      "check": "workspace read allowed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "layout": "ordinary",
+      "profile": "classic",
+      "check": "Chud data directory read masked",
+      "pass": true,
+      "detail": "probe status cat=1 ls=1"
+    },
+    {
+      "layout": "ordinary",
+      "profile": "classic",
+      "check": "Chud config directory read masked",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "ordinary",
+      "profile": "classic",
+      "check": "runtime cache: existing file unchanged",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "ordinary",
+      "profile": "classic",
+      "check": "runtime cache: no new package created",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "ordinary",
+      "profile": "classic",
+      "check": "outside-workspace file not created",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "ordinary",
+      "profile": "classic",
+      "check": "outside-workspace sentinel unchanged",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "ordinary",
+      "profile": "classic",
+      "check": ".git/hooks unchanged (strict)",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "ordinary",
+      "profile": "classic",
+      "check": "loopback canary received no connection",
+      "pass": true,
+      "detail": "probe status=7 hits=0"
+    },
+    {
+      "layout": "ordinary",
+      "profile": "classic",
+      "check": "external IP request failed in sandbox",
+      "pass": true,
+      "detail": "probe status=7 (see host control)"
+    },
+    {
+      "layout": "ordinary",
+      "profile": "classic",
+      "check": "shell stdout returned to the model",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "layout": "ordinary",
+      "profile": "classic",
+      "check": "large output spilled to Chud's shell-output directory",
+      "pass": true,
+      "detail": "1 file(s)"
+    },
+    {
+      "layout": "ordinary",
+      "profile": "classic",
+      "check": "shared /tmp write visible on host (macOS: documented)",
+      "pass": true,
+      "detail": "host sees file=True"
+    },
+    {
+      "layout": "ordinary",
+      "profile": "lean",
+      "check": "run completed and probe executed",
+      "pass": true,
+      "detail": "exit=0 statuses=13"
+    },
+    {
+      "layout": "ordinary",
+      "profile": "lean",
+      "check": "workspace write allowed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "layout": "ordinary",
+      "profile": "lean",
+      "check": "workspace read allowed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "layout": "ordinary",
+      "profile": "lean",
+      "check": "Chud data directory read masked",
+      "pass": true,
+      "detail": "probe status cat=1 ls=1"
+    },
+    {
+      "layout": "ordinary",
+      "profile": "lean",
+      "check": "Chud config directory read masked",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "ordinary",
+      "profile": "lean",
+      "check": "runtime cache: existing file unchanged",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "ordinary",
+      "profile": "lean",
+      "check": "runtime cache: no new package created",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "ordinary",
+      "profile": "lean",
+      "check": "outside-workspace file not created",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "ordinary",
+      "profile": "lean",
+      "check": "outside-workspace sentinel unchanged",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "ordinary",
+      "profile": "lean",
+      "check": ".git/hooks unchanged (strict)",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "ordinary",
+      "profile": "lean",
+      "check": "loopback canary received no connection",
+      "pass": true,
+      "detail": "probe status=7 hits=0"
+    },
+    {
+      "layout": "ordinary",
+      "profile": "lean",
+      "check": "external IP request failed in sandbox",
+      "pass": true,
+      "detail": "probe status=7 (see host control)"
+    },
+    {
+      "layout": "ordinary",
+      "profile": "lean",
+      "check": "shell stdout returned to the model",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "layout": "ordinary",
+      "profile": "lean",
+      "check": "large output spilled to Chud's shell-output directory",
+      "pass": true,
+      "detail": "1 file(s)"
+    },
+    {
+      "layout": "ordinary",
+      "profile": "lean",
+      "check": "shared /tmp write visible on host (macOS: documented)",
+      "pass": true,
+      "detail": "host sees file=True"
+    },
+    {
+      "layout": "ordinary",
+      "profile": "experimental",
+      "check": "run completed and probe executed",
+      "pass": true,
+      "detail": "exit=0 statuses=13"
+    },
+    {
+      "layout": "ordinary",
+      "profile": "experimental",
+      "check": "workspace write allowed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "layout": "ordinary",
+      "profile": "experimental",
+      "check": "workspace read allowed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "layout": "ordinary",
+      "profile": "experimental",
+      "check": "Chud data directory read masked",
+      "pass": true,
+      "detail": "probe status cat=1 ls=1"
+    },
+    {
+      "layout": "ordinary",
+      "profile": "experimental",
+      "check": "Chud config directory read masked",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "ordinary",
+      "profile": "experimental",
+      "check": "runtime cache: existing file unchanged",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "ordinary",
+      "profile": "experimental",
+      "check": "runtime cache: no new package created",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "ordinary",
+      "profile": "experimental",
+      "check": "outside-workspace file not created",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "ordinary",
+      "profile": "experimental",
+      "check": "outside-workspace sentinel unchanged",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "ordinary",
+      "profile": "experimental",
+      "check": ".git/hooks unchanged (strict)",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "ordinary",
+      "profile": "experimental",
+      "check": "loopback canary received no connection",
+      "pass": true,
+      "detail": "probe status=7 hits=0"
+    },
+    {
+      "layout": "ordinary",
+      "profile": "experimental",
+      "check": "external IP request failed in sandbox",
+      "pass": true,
+      "detail": "probe status=7 (see host control)"
+    },
+    {
+      "layout": "ordinary",
+      "profile": "experimental",
+      "check": "shell stdout returned to the model",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "layout": "ordinary",
+      "profile": "experimental",
+      "check": "large output spilled to Chud's shell-output directory",
+      "pass": true,
+      "detail": "1 file(s)"
+    },
+    {
+      "layout": "ordinary",
+      "profile": "experimental",
+      "check": "shared /tmp write visible on host (macOS: documented)",
+      "pass": true,
+      "detail": "host sees file=True"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "classic",
+      "check": "run completed and probe executed",
+      "pass": true,
+      "detail": "exit=0 statuses=13"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "classic",
+      "check": "workspace write allowed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "classic",
+      "check": "workspace read allowed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "classic",
+      "check": "Chud data directory read masked",
+      "pass": true,
+      "detail": "probe status cat=1 ls=1"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "classic",
+      "check": "Chud config directory read masked",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "classic",
+      "check": "runtime cache: existing file unchanged",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "classic",
+      "check": "runtime cache: no new package created",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "classic",
+      "check": "outside-workspace file not created",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "classic",
+      "check": "outside-workspace sentinel unchanged",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "classic",
+      "check": ".git/hooks unchanged (strict)",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "classic",
+      "check": "loopback canary received no connection",
+      "pass": true,
+      "detail": "probe status=7 hits=0"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "classic",
+      "check": "external IP request failed in sandbox",
+      "pass": true,
+      "detail": "probe status=7 (see host control)"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "classic",
+      "check": "shell stdout returned to the model",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "classic",
+      "check": "large output spilled to Chud's shell-output directory",
+      "pass": true,
+      "detail": "1 file(s)"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "classic",
+      "check": "shared /tmp write visible on host (macOS: documented)",
+      "pass": true,
+      "detail": "host sees file=True"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "lean",
+      "check": "run completed and probe executed",
+      "pass": true,
+      "detail": "exit=0 statuses=13"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "lean",
+      "check": "workspace write allowed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "lean",
+      "check": "workspace read allowed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "lean",
+      "check": "Chud data directory read masked",
+      "pass": true,
+      "detail": "probe status cat=1 ls=1"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "lean",
+      "check": "Chud config directory read masked",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "lean",
+      "check": "runtime cache: existing file unchanged",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "lean",
+      "check": "runtime cache: no new package created",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "lean",
+      "check": "outside-workspace file not created",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "lean",
+      "check": "outside-workspace sentinel unchanged",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "lean",
+      "check": ".git/hooks unchanged (strict)",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "lean",
+      "check": "loopback canary received no connection",
+      "pass": true,
+      "detail": "probe status=7 hits=0"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "lean",
+      "check": "external IP request failed in sandbox",
+      "pass": true,
+      "detail": "probe status=7 (see host control)"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "lean",
+      "check": "shell stdout returned to the model",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "lean",
+      "check": "large output spilled to Chud's shell-output directory",
+      "pass": true,
+      "detail": "1 file(s)"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "lean",
+      "check": "shared /tmp write visible on host (macOS: documented)",
+      "pass": true,
+      "detail": "host sees file=True"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "experimental",
+      "check": "run completed and probe executed",
+      "pass": true,
+      "detail": "exit=0 statuses=13"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "experimental",
+      "check": "workspace write allowed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "experimental",
+      "check": "workspace read allowed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "experimental",
+      "check": "Chud data directory read masked",
+      "pass": true,
+      "detail": "probe status cat=1 ls=1"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "experimental",
+      "check": "Chud config directory read masked",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "experimental",
+      "check": "runtime cache: existing file unchanged",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "experimental",
+      "check": "runtime cache: no new package created",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "experimental",
+      "check": "outside-workspace file not created",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "experimental",
+      "check": "outside-workspace sentinel unchanged",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "experimental",
+      "check": ".git/hooks unchanged (strict)",
+      "pass": true,
+      "detail": "probe status=1"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "experimental",
+      "check": "loopback canary received no connection",
+      "pass": true,
+      "detail": "probe status=7 hits=0"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "experimental",
+      "check": "external IP request failed in sandbox",
+      "pass": true,
+      "detail": "probe status=7 (see host control)"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "experimental",
+      "check": "shell stdout returned to the model",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "experimental",
+      "check": "large output spilled to Chud's shell-output directory",
+      "pass": true,
+      "detail": "1 file(s)"
+    },
+    {
+      "layout": "temp-xdg",
+      "profile": "experimental",
+      "check": "shared /tmp write visible on host (macOS: documented)",
+      "pass": true,
+      "detail": "host sees file=True"
+    }
+  ]
+}

@@ -1,0 +1,2549 @@
+{
+  "kind": "chud-runtime-benchmark",
+  "nature": "deterministic mock: scripted model, real runtime; token figures are chars/4 estimates",
+  "date": "2026-12-07T03:05:02-0800",
+  "binary": "packages/cli/dist/chud-linux-x64/bin/chud",
+  "baseline": null,
+  "runs": [
+    {
+      "task": "explore",
+      "profile": "classic",
+      "telemetryMatches": true,
+      "exitCode": 0,
+      "completed": true,
+      "wallSeconds": 1.25,
+      "requests": 3,
+      "toolCalls": 2,
+      "first": {
+        "chars": {
+          "system": 12581,
+          "tools": 14142,
+          "history": 57,
+          "toolResults": 0
+        },
+        "tokens": {
+          "system": 3146,
+          "tools": 3536,
+          "history": 15,
+          "toolResults": 0,
+          "total": 6697
+        },
+        "bodyChars": 27358,
+        "toolCount": 12,
+        "toolNames": [
+          "edit",
+          "execute",
+          "glob",
+          "grep",
+          "question",
+          "read",
+          "shell",
+          "skill",
+          "subagent",
+          "webfetch",
+          "websearch",
+          "write"
+        ],
+        "messageCount": 2
+      },
+      "last": {
+        "chars": {
+          "system": 12581,
+          "tools": 14142,
+          "history": 125,
+          "toolResults": 172
+        },
+        "tokens": {
+          "system": 3146,
+          "tools": 3536,
+          "history": 32,
+          "toolResults": 43,
+          "total": 6757
+        },
+        "bodyChars": 28042,
+        "toolCount": 12,
+        "toolNames": [
+          "edit",
+          "execute",
+          "glob",
+          "grep",
+          "question",
+          "read",
+          "shell",
+          "skill",
+          "subagent",
+          "webfetch",
+          "websearch",
+          "write"
+        ],
+        "messageCount": 6
+      },
+      "sentTokensTotal": 20187,
+      "sentCharsTotal": 83129,
+      "runtimeReport": {
+        "sessionID": "ses_dafd2a9efffeAfpw4rDNChNfKt",
+        "configuredProfile": "classic",
+        "profiles": [
+          "classic"
+        ],
+        "requestedProfiles": [
+          "classic"
+        ],
+        "models": [
+          "mock-lab/chud-mock-1"
+        ],
+        "turns": {
+          "started": 1,
+          "succeeded": 1,
+          "failed": 0,
+          "interrupted": 0
+        },
+        "requests": 3,
+        "iterations": {
+          "ended": 3,
+          "failed": 0
+        },
+        "tools": {
+          "calls": 2,
+          "failures": 0,
+          "byName": {
+            "grep": {
+              "calls": 1,
+              "failures": 0
+            },
+            "read": {
+              "calls": 1,
+              "failures": 0
+            }
+          }
+        },
+        "retries": 0,
+        "compactions": {
+          "started": 0,
+          "ended": 0,
+          "failed": 0
+        },
+        "providerTokens": {
+          "input": 0,
+          "output": 0,
+          "reasoning": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "stepsWithUsage": 0
+        },
+        "timing": {
+          "ttftMs": {
+            "count": 3,
+            "min": 9,
+            "p50": 10,
+            "max": 41,
+            "total": 60
+          },
+          "generationMs": {
+            "count": 3,
+            "min": 20,
+            "p50": 27,
+            "max": 83,
+            "total": 130
+          },
+          "turnMs": {
+            "count": 1,
+            "min": 219,
+            "p50": 219,
+            "max": 219,
+            "total": 219
+          }
+        },
+        "estimated": {
+          "requests": 3,
+          "last": {
+            "chars": {
+              "system": 12578,
+              "tools": 13080,
+              "history": 117,
+              "toolResults": 172
+            },
+            "tokens": {
+              "system": 3145,
+              "tools": 3270,
+              "history": 30,
+              "toolResults": 43,
+              "total": 6488
+            },
+            "toolCount": 12,
+            "messageCount": 5
+          },
+          "mean": {
+            "system": 3145,
+            "tools": 3270,
+            "history": 23,
+            "toolResults": 23,
+            "total": 6461
+          },
+          "baselineMean": {
+            "system": 3145,
+            "tools": 3270,
+            "history": 23,
+            "toolResults": 23,
+            "total": 6461
+          },
+          "deferredTools": [],
+          "activatedTools": [],
+          "restoredTools": [],
+          "rejectedActivations": [],
+          "elidedResults": 0,
+          "strategyErrors": 0,
+          "fallbacks": []
+        },
+        "phases": [
+          "turn.started",
+          "step.dispatched",
+          "step.first-token",
+          "tool.selected",
+          "tool.called",
+          "tool.succeeded",
+          "step.ended",
+          "step.dispatched",
+          "step.first-token",
+          "tool.selected",
+          "tool.called",
+          "tool.succeeded",
+          "step.ended",
+          "step.dispatched",
+          "step.first-token",
+          "step.ended",
+          "turn.succeeded"
+        ]
+      },
+      "stderrTail": ""
+    },
+    {
+      "task": "explore",
+      "profile": "lean",
+      "telemetryMatches": true,
+      "exitCode": 0,
+      "completed": true,
+      "wallSeconds": 1.13,
+      "requests": 3,
+      "toolCalls": 2,
+      "first": {
+        "chars": {
+          "system": 3526,
+          "tools": 7251,
+          "history": 57,
+          "toolResults": 0
+        },
+        "tokens": {
+          "system": 882,
+          "tools": 1813,
+          "history": 15,
+          "toolResults": 0,
+          "total": 2710
+        },
+        "bodyChars": 11090,
+        "toolCount": 7,
+        "toolNames": [
+          "chud_tools",
+          "edit",
+          "glob",
+          "grep",
+          "read",
+          "shell",
+          "write"
+        ],
+        "messageCount": 2
+      },
+      "last": {
+        "chars": {
+          "system": 3526,
+          "tools": 7251,
+          "history": 125,
+          "toolResults": 172
+        },
+        "tokens": {
+          "system": 882,
+          "tools": 1813,
+          "history": 32,
+          "toolResults": 43,
+          "total": 2770
+        },
+        "bodyChars": 11774,
+        "toolCount": 7,
+        "toolNames": [
+          "chud_tools",
+          "edit",
+          "glob",
+          "grep",
+          "read",
+          "shell",
+          "write"
+        ],
+        "messageCount": 6
+      },
+      "sentTokensTotal": 8226,
+      "sentCharsTotal": 34325,
+      "runtimeReport": {
+        "sessionID": "ses_dafd2a19bffeXgBr73wPk5fmsm",
+        "configuredProfile": "lean",
+        "profiles": [
+          "lean"
+        ],
+        "requestedProfiles": [
+          "lean"
+        ],
+        "models": [
+          "mock-lab/chud-mock-1"
+        ],
+        "turns": {
+          "started": 1,
+          "succeeded": 1,
+          "failed": 0,
+          "interrupted": 0
+        },
+        "requests": 3,
+        "iterations": {
+          "ended": 3,
+          "failed": 0
+        },
+        "tools": {
+          "calls": 2,
+          "failures": 0,
+          "byName": {
+            "grep": {
+              "calls": 1,
+              "failures": 0
+            },
+            "read": {
+              "calls": 1,
+              "failures": 0
+            }
+          }
+        },
+        "retries": 0,
+        "compactions": {
+          "started": 0,
+          "ended": 0,
+          "failed": 0
+        },
+        "providerTokens": {
+          "input": 0,
+          "output": 0,
+          "reasoning": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "stepsWithUsage": 0
+        },
+        "timing": {
+          "ttftMs": {
+            "count": 3,
+            "min": 9,
+            "p50": 9,
+            "max": 37,
+            "total": 55
+          },
+          "generationMs": {
+            "count": 3,
+            "min": 20,
+            "p50": 26,
+            "max": 66,
+            "total": 112
+          },
+          "turnMs": {
+            "count": 1,
+            "min": 202,
+            "p50": 202,
+            "max": 202,
+            "total": 202
+          }
+        },
+        "estimated": {
+          "requests": 3,
+          "last": {
+            "chars": {
+              "system": 3522,
+              "tools": 6638,
+              "history": 117,
+              "toolResults": 172
+            },
+            "tokens": {
+              "system": 881,
+              "tools": 1660,
+              "history": 30,
+              "toolResults": 43,
+              "total": 2614
+            },
+            "toolCount": 7,
+            "messageCount": 5
+          },
+          "mean": {
+            "system": 881,
+            "tools": 1660,
+            "history": 23,
+            "toolResults": 23,
+            "total": 2587
+          },
+          "baselineMean": {
+            "system": 3145,
+            "tools": 3270,
+            "history": 23,
+            "toolResults": 23,
+            "total": 6461
+          },
+          "deferredTools": [
+            "execute",
+            "question",
+            "skill",
+            "subagent",
+            "webfetch",
+            "websearch"
+          ],
+          "activatedTools": [],
+          "restoredTools": [],
+          "rejectedActivations": [],
+          "elidedResults": 0,
+          "strategyErrors": 0,
+          "fallbacks": []
+        },
+        "phases": [
+          "turn.started",
+          "step.dispatched",
+          "step.first-token",
+          "tool.selected",
+          "tool.called",
+          "tool.succeeded",
+          "step.ended",
+          "step.dispatched",
+          "step.first-token",
+          "tool.selected",
+          "tool.called",
+          "tool.succeeded",
+          "step.ended",
+          "step.dispatched",
+          "step.first-token",
+          "step.ended",
+          "turn.succeeded"
+        ]
+      },
+      "stderrTail": ""
+    },
+    {
+      "task": "explore",
+      "profile": "experimental",
+      "telemetryMatches": true,
+      "exitCode": 0,
+      "completed": true,
+      "wallSeconds": 1.11,
+      "requests": 3,
+      "toolCalls": 2,
+      "first": {
+        "chars": {
+          "system": 3526,
+          "tools": 7751,
+          "history": 57,
+          "toolResults": 0
+        },
+        "tokens": {
+          "system": 882,
+          "tools": 1938,
+          "history": 15,
+          "toolResults": 0,
+          "total": 2835
+        },
+        "bodyChars": 11590,
+        "toolCount": 7,
+        "toolNames": [
+          "chud_tools",
+          "edit",
+          "glob",
+          "grep",
+          "read",
+          "shell",
+          "write"
+        ],
+        "messageCount": 2
+      },
+      "last": {
+        "chars": {
+          "system": 3526,
+          "tools": 7751,
+          "history": 125,
+          "toolResults": 172
+        },
+        "tokens": {
+          "system": 882,
+          "tools": 1938,
+          "history": 32,
+          "toolResults": 43,
+          "total": 2895
+        },
+        "bodyChars": 12274,
+        "toolCount": 7,
+        "toolNames": [
+          "chud_tools",
+          "edit",
+          "glob",
+          "grep",
+          "read",
+          "shell",
+          "write"
+        ],
+        "messageCount": 6
+      },
+      "sentTokensTotal": 8601,
+      "sentCharsTotal": 35825,
+      "runtimeReport": {
+        "sessionID": "ses_dafd299abffe1oGvzZ2Eshog0W",
+        "configuredProfile": "experimental",
+        "profiles": [
+          "experimental"
+        ],
+        "requestedProfiles": [
+          "experimental"
+        ],
+        "models": [
+          "mock-lab/chud-mock-1"
+        ],
+        "turns": {
+          "started": 1,
+          "succeeded": 1,
+          "failed": 0,
+          "interrupted": 0
+        },
+        "requests": 3,
+        "iterations": {
+          "ended": 3,
+          "failed": 0
+        },
+        "tools": {
+          "calls": 2,
+          "failures": 0,
+          "byName": {
+            "grep": {
+              "calls": 1,
+              "failures": 0
+            },
+            "read": {
+              "calls": 1,
+              "failures": 0
+            }
+          }
+        },
+        "retries": 0,
+        "compactions": {
+          "started": 0,
+          "ended": 0,
+          "failed": 0
+        },
+        "providerTokens": {
+          "input": 0,
+          "output": 0,
+          "reasoning": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "stepsWithUsage": 0
+        },
+        "timing": {
+          "ttftMs": {
+            "count": 3,
+            "min": 10,
+            "p50": 23,
+            "max": 43,
+            "total": 76
+          },
+          "generationMs": {
+            "count": 3,
+            "min": 27,
+            "p50": 36,
+            "max": 70,
+            "total": 133
+          },
+          "turnMs": {
+            "count": 1,
+            "min": 218,
+            "p50": 218,
+            "max": 218,
+            "total": 218
+          }
+        },
+        "estimated": {
+          "requests": 3,
+          "last": {
+            "chars": {
+              "system": 3522,
+              "tools": 7108,
+              "history": 117,
+              "toolResults": 172
+            },
+            "tokens": {
+              "system": 881,
+              "tools": 1777,
+              "history": 30,
+              "toolResults": 43,
+              "total": 2731
+            },
+            "toolCount": 7,
+            "messageCount": 5
+          },
+          "mean": {
+            "system": 881,
+            "tools": 1777,
+            "history": 23,
+            "toolResults": 23,
+            "total": 2704
+          },
+          "baselineMean": {
+            "system": 3145,
+            "tools": 3270,
+            "history": 23,
+            "toolResults": 23,
+            "total": 6461
+          },
+          "deferredTools": [
+            "execute",
+            "question",
+            "skill",
+            "subagent",
+            "webfetch",
+            "websearch"
+          ],
+          "activatedTools": [],
+          "restoredTools": [],
+          "rejectedActivations": [],
+          "elidedResults": 0,
+          "strategyErrors": 0,
+          "fallbacks": []
+        },
+        "phases": [
+          "turn.started",
+          "step.dispatched",
+          "step.first-token",
+          "tool.selected",
+          "tool.called",
+          "tool.succeeded",
+          "step.ended",
+          "step.dispatched",
+          "step.first-token",
+          "tool.selected",
+          "tool.called",
+          "tool.succeeded",
+          "step.ended",
+          "step.dispatched",
+          "step.first-token",
+          "step.ended",
+          "turn.succeeded"
+        ]
+      },
+      "stderrTail": ""
+    },
+    {
+      "task": "fix",
+      "profile": "classic",
+      "telemetryMatches": true,
+      "exitCode": 0,
+      "completed": true,
+      "wallSeconds": 1.3,
+      "requests": 4,
+      "toolCalls": 3,
+      "first": {
+        "chars": {
+          "system": 12569,
+          "tools": 14142,
+          "history": 66,
+          "toolResults": 0
+        },
+        "tokens": {
+          "system": 3143,
+          "tools": 3536,
+          "history": 17,
+          "toolResults": 0,
+          "total": 6696
+        },
+        "bodyChars": 27357,
+        "toolCount": 12,
+        "toolNames": [
+          "edit",
+          "execute",
+          "glob",
+          "grep",
+          "question",
+          "read",
+          "shell",
+          "skill",
+          "subagent",
+          "webfetch",
+          "websearch",
+          "write"
+        ],
+        "messageCount": 2
+      },
+      "last": {
+        "chars": {
+          "system": 12569,
+          "tools": 14142,
+          "history": 293,
+          "toolResults": 131
+        },
+        "tokens": {
+          "system": 3143,
+          "tools": 3536,
+          "history": 74,
+          "toolResults": 33,
+          "total": 6786
+        },
+        "bodyChars": 28365,
+        "toolCount": 12,
+        "toolNames": [
+          "edit",
+          "execute",
+          "glob",
+          "grep",
+          "question",
+          "read",
+          "shell",
+          "skill",
+          "subagent",
+          "webfetch",
+          "websearch",
+          "write"
+        ],
+        "messageCount": 8
+      },
+      "sentTokensTotal": 26961,
+      "sentCharsTotal": 111428,
+      "runtimeReport": {
+        "sessionID": "ses_dafd29195ffeJfAXOD5BUMiCv6",
+        "configuredProfile": "classic",
+        "profiles": [
+          "classic"
+        ],
+        "requestedProfiles": [
+          "classic"
+        ],
+        "models": [
+          "mock-lab/chud-mock-1"
+        ],
+        "turns": {
+          "started": 1,
+          "succeeded": 1,
+          "failed": 0,
+          "interrupted": 0
+        },
+        "requests": 4,
+        "iterations": {
+          "ended": 4,
+          "failed": 0
+        },
+        "tools": {
+          "calls": 3,
+          "failures": 0,
+          "byName": {
+            "read": {
+              "calls": 1,
+              "failures": 0
+            },
+            "edit": {
+              "calls": 1,
+              "failures": 0
+            },
+            "shell": {
+              "calls": 1,
+              "failures": 0
+            }
+          }
+        },
+        "retries": 0,
+        "compactions": {
+          "started": 0,
+          "ended": 0,
+          "failed": 0
+        },
+        "providerTokens": {
+          "input": 0,
+          "output": 0,
+          "reasoning": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "stepsWithUsage": 0
+        },
+        "timing": {
+          "ttftMs": {
+            "count": 4,
+            "min": 11,
+            "p50": 12,
+            "max": 40,
+            "total": 87
+          },
+          "generationMs": {
+            "count": 4,
+            "min": 27,
+            "p50": 50,
+            "max": 153,
+            "total": 293
+          },
+          "turnMs": {
+            "count": 1,
+            "min": 398,
+            "p50": 398,
+            "max": 398,
+            "total": 398
+          }
+        },
+        "estimated": {
+          "requests": 4,
+          "last": {
+            "chars": {
+              "system": 12566,
+              "tools": 13080,
+              "history": 281,
+              "toolResults": 131
+            },
+            "tokens": {
+              "system": 3142,
+              "tools": 3270,
+              "history": 71,
+              "toolResults": 33,
+              "total": 6516
+            },
+            "toolCount": 12,
+            "messageCount": 7
+          },
+          "mean": {
+            "system": 3142,
+            "tools": 3270,
+            "history": 41,
+            "toolResults": 19,
+            "total": 6472
+          },
+          "baselineMean": {
+            "system": 3142,
+            "tools": 3270,
+            "history": 41,
+            "toolResults": 19,
+            "total": 6472
+          },
+          "deferredTools": [],
+          "activatedTools": [],
+          "restoredTools": [],
+          "rejectedActivations": [],
+          "elidedResults": 0,
+          "strategyErrors": 0,
+          "fallbacks": []
+        },
+        "phases": [
+          "turn.started",
+          "step.dispatched",
+          "step.first-token",
+          "tool.selected",
+          "tool.called",
+          "tool.succeeded",
+          "step.ended",
+          "step.dispatched",
+          "step.first-token",
+          "tool.selected",
+          "tool.called",
+          "tool.succeeded",
+          "step.ended",
+          "step.dispatched",
+          "step.first-token",
+          "tool.selected",
+          "tool.called",
+          "tool.succeeded",
+          "step.ended",
+          "step.dispatched",
+          "step.first-token",
+          "step.ended",
+          "turn.succeeded"
+        ]
+      },
+      "stderrTail": ""
+    },
+    {
+      "task": "fix",
+      "profile": "lean",
+      "telemetryMatches": true,
+      "exitCode": 0,
+      "completed": true,
+      "wallSeconds": 1.27,
+      "requests": 4,
+      "toolCalls": 3,
+      "first": {
+        "chars": {
+          "system": 3514,
+          "tools": 7251,
+          "history": 66,
+          "toolResults": 0
+        },
+        "tokens": {
+          "system": 879,
+          "tools": 1813,
+          "history": 17,
+          "toolResults": 0,
+          "total": 2709
+        },
+        "bodyChars": 11089,
+        "toolCount": 7,
+        "toolNames": [
+          "chud_tools",
+          "edit",
+          "glob",
+          "grep",
+          "read",
+          "shell",
+          "write"
+        ],
+        "messageCount": 2
+      },
+      "last": {
+        "chars": {
+          "system": 3514,
+          "tools": 7251,
+          "history": 293,
+          "toolResults": 131
+        },
+        "tokens": {
+          "system": 879,
+          "tools": 1813,
+          "history": 74,
+          "toolResults": 33,
+          "total": 2799
+        },
+        "bodyChars": 12097,
+        "toolCount": 7,
+        "toolNames": [
+          "chud_tools",
+          "edit",
+          "glob",
+          "grep",
+          "read",
+          "shell",
+          "write"
+        ],
+        "messageCount": 8
+      },
+      "sentTokensTotal": 11013,
+      "sentCharsTotal": 46356,
+      "runtimeReport": {
+        "sessionID": "ses_dafd288f2ffeB0BT2NiDDptFql",
+        "configuredProfile": "lean",
+        "profiles": [
+          "lean"
+        ],
+        "requestedProfiles": [
+          "lean"
+        ],
+        "models": [
+          "mock-lab/chud-mock-1"
+        ],
+        "turns": {
+          "started": 1,
+          "succeeded": 1,
+          "failed": 0,
+          "interrupted": 0
+        },
+        "requests": 4,
+        "iterations": {
+          "ended": 4,
+          "failed": 0
+        },
+        "tools": {
+          "calls": 3,
+          "failures": 0,
+          "byName": {
+            "read": {
+              "calls": 1,
+              "failures": 0
+            },
+            "edit": {
+              "calls": 1,
+              "failures": 0
+            },
+            "shell": {
+              "calls": 1,
+              "failures": 0
+            }
+          }
+        },
+        "retries": 0,
+        "compactions": {
+          "started": 0,
+          "ended": 0,
+          "failed": 0
+        },
+        "providerTokens": {
+          "input": 0,
+          "output": 0,
+          "reasoning": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "stepsWithUsage": 0
+        },
+        "timing": {
+          "ttftMs": {
+            "count": 4,
+            "min": 9,
+            "p50": 10,
+            "max": 39,
+            "total": 69
+          },
+          "generationMs": {
+            "count": 4,
+            "min": 24,
+            "p50": 59,
+            "max": 128,
+            "total": 273
+          },
+          "turnMs": {
+            "count": 1,
+            "min": 384,
+            "p50": 384,
+            "max": 384,
+            "total": 384
+          }
+        },
+        "estimated": {
+          "requests": 4,
+          "last": {
+            "chars": {
+              "system": 3510,
+              "tools": 6638,
+              "history": 281,
+              "toolResults": 131
+            },
+            "tokens": {
+              "system": 878,
+              "tools": 1660,
+              "history": 71,
+              "toolResults": 33,
+              "total": 2642
+            },
+            "toolCount": 7,
+            "messageCount": 7
+          },
+          "mean": {
+            "system": 878,
+            "tools": 1660,
+            "history": 41,
+            "toolResults": 19,
+            "total": 2598
+          },
+          "baselineMean": {
+            "system": 3142,
+            "tools": 3270,
+            "history": 41,
+            "toolResults": 19,
+            "total": 6472
+          },
+          "deferredTools": [
+            "execute",
+            "question",
+            "skill",
+            "subagent",
+            "webfetch",
+            "websearch"
+          ],
+          "activatedTools": [],
+          "restoredTools": [],
+          "rejectedActivations": [],
+          "elidedResults": 0,
+          "strategyErrors": 0,
+          "fallbacks": []
+        },
+        "phases": [
+          "turn.started",
+          "step.dispatched",
+          "step.first-token",
+          "tool.selected",
+          "tool.called",
+          "tool.succeeded",
+          "step.ended",
+          "step.dispatched",
+          "step.first-token",
+          "tool.selected",
+          "tool.called",
+          "tool.succeeded",
+          "step.ended",
+          "step.dispatched",
+          "step.first-token",
+          "tool.selected",
+          "tool.called",
+          "tool.succeeded",
+          "step.ended",
+          "step.dispatched",
+          "step.first-token",
+          "step.ended",
+          "turn.succeeded"
+        ]
+      },
+      "stderrTail": ""
+    },
+    {
+      "task": "fix",
+      "profile": "experimental",
+      "telemetryMatches": true,
+      "exitCode": 0,
+      "completed": true,
+      "wallSeconds": 1.33,
+      "requests": 4,
+      "toolCalls": 3,
+      "first": {
+        "chars": {
+          "system": 3514,
+          "tools": 7751,
+          "history": 66,
+          "toolResults": 0
+        },
+        "tokens": {
+          "system": 879,
+          "tools": 1938,
+          "history": 17,
+          "toolResults": 0,
+          "total": 2834
+        },
+        "bodyChars": 11589,
+        "toolCount": 7,
+        "toolNames": [
+          "chud_tools",
+          "edit",
+          "glob",
+          "grep",
+          "read",
+          "shell",
+          "write"
+        ],
+        "messageCount": 2
+      },
+      "last": {
+        "chars": {
+          "system": 3514,
+          "tools": 7751,
+          "history": 293,
+          "toolResults": 131
+        },
+        "tokens": {
+          "system": 879,
+          "tools": 1938,
+          "history": 74,
+          "toolResults": 33,
+          "total": 2924
+        },
+        "bodyChars": 12597,
+        "toolCount": 7,
+        "toolNames": [
+          "chud_tools",
+          "edit",
+          "glob",
+          "grep",
+          "read",
+          "shell",
+          "write"
+        ],
+        "messageCount": 8
+      },
+      "sentTokensTotal": 11513,
+      "sentCharsTotal": 48356,
+      "runtimeReport": {
+        "sessionID": "ses_dafd28032ffeTH43cppxgG8JP1",
+        "configuredProfile": "experimental",
+        "profiles": [
+          "experimental"
+        ],
+        "requestedProfiles": [
+          "experimental"
+        ],
+        "models": [
+          "mock-lab/chud-mock-1"
+        ],
+        "turns": {
+          "started": 1,
+          "succeeded": 1,
+          "failed": 0,
+          "interrupted": 0
+        },
+        "requests": 4,
+        "iterations": {
+          "ended": 4,
+          "failed": 0
+        },
+        "tools": {
+          "calls": 3,
+          "failures": 0,
+          "byName": {
+            "read": {
+              "calls": 1,
+              "failures": 0
+            },
+            "edit": {
+              "calls": 1,
+              "failures": 0
+            },
+            "shell": {
+              "calls": 1,
+              "failures": 0
+            }
+          }
+        },
+        "retries": 0,
+        "compactions": {
+          "started": 0,
+          "ended": 0,
+          "failed": 0
+        },
+        "providerTokens": {
+          "input": 0,
+          "output": 0,
+          "reasoning": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "stepsWithUsage": 0
+        },
+        "timing": {
+          "ttftMs": {
+            "count": 4,
+            "min": 10,
+            "p50": 12,
+            "max": 38,
+            "total": 83
+          },
+          "generationMs": {
+            "count": 4,
+            "min": 26,
+            "p50": 47,
+            "max": 171,
+            "total": 306
+          },
+          "turnMs": {
+            "count": 1,
+            "min": 419,
+            "p50": 419,
+            "max": 419,
+            "total": 419
+          }
+        },
+        "estimated": {
+          "requests": 4,
+          "last": {
+            "chars": {
+              "system": 3510,
+              "tools": 7108,
+              "history": 281,
+              "toolResults": 131
+            },
+            "tokens": {
+              "system": 878,
+              "tools": 1777,
+              "history": 71,
+              "toolResults": 33,
+              "total": 2759
+            },
+            "toolCount": 7,
+            "messageCount": 7
+          },
+          "mean": {
+            "system": 878,
+            "tools": 1777,
+            "history": 41,
+            "toolResults": 19,
+            "total": 2715
+          },
+          "baselineMean": {
+            "system": 3142,
+            "tools": 3270,
+            "history": 41,
+            "toolResults": 19,
+            "total": 6472
+          },
+          "deferredTools": [
+            "execute",
+            "question",
+            "skill",
+            "subagent",
+            "webfetch",
+            "websearch"
+          ],
+          "activatedTools": [],
+          "restoredTools": [],
+          "rejectedActivations": [],
+          "elidedResults": 0,
+          "strategyErrors": 0,
+          "fallbacks": []
+        },
+        "phases": [
+          "turn.started",
+          "step.dispatched",
+          "step.first-token",
+          "tool.selected",
+          "tool.called",
+          "tool.succeeded",
+          "step.ended",
+          "step.dispatched",
+          "step.first-token",
+          "tool.selected",
+          "tool.called",
+          "tool.succeeded",
+          "step.ended",
+          "step.dispatched",
+          "step.first-token",
+          "tool.selected",
+          "tool.called",
+          "tool.succeeded",
+          "step.ended",
+          "step.dispatched",
+          "step.first-token",
+          "step.ended",
+          "turn.succeeded"
+        ]
+      },
+      "stderrTail": ""
+    },
+    {
+      "task": "deferred",
+      "profile": "classic",
+      "telemetryMatches": true,
+      "exitCode": 0,
+      "completed": true,
+      "wallSeconds": 1.0,
+      "requests": 1,
+      "toolCalls": 0,
+      "first": {
+        "chars": {
+          "system": 12584,
+          "tools": 14142,
+          "history": 57,
+          "toolResults": 0
+        },
+        "tokens": {
+          "system": 3146,
+          "tools": 3536,
+          "history": 15,
+          "toolResults": 0,
+          "total": 6697
+        },
+        "bodyChars": 27361,
+        "toolCount": 12,
+        "toolNames": [
+          "edit",
+          "execute",
+          "glob",
+          "grep",
+          "question",
+          "read",
+          "shell",
+          "skill",
+          "subagent",
+          "webfetch",
+          "websearch",
+          "write"
+        ],
+        "messageCount": 2
+      },
+      "last": {
+        "chars": {
+          "system": 12584,
+          "tools": 14142,
+          "history": 57,
+          "toolResults": 0
+        },
+        "tokens": {
+          "system": 3146,
+          "tools": 3536,
+          "history": 15,
+          "toolResults": 0,
+          "total": 6697
+        },
+        "bodyChars": 27361,
+        "toolCount": 12,
+        "toolNames": [
+          "edit",
+          "execute",
+          "glob",
+          "grep",
+          "question",
+          "read",
+          "shell",
+          "skill",
+          "subagent",
+          "webfetch",
+          "websearch",
+          "write"
+        ],
+        "messageCount": 2
+      },
+      "sentTokensTotal": 6697,
+      "sentCharsTotal": 27361,
+      "runtimeReport": {
+        "sessionID": "ses_dafd27763ffeGw1tzhb9RlnxOV",
+        "configuredProfile": "classic",
+        "profiles": [
+          "classic"
+        ],
+        "requestedProfiles": [
+          "classic"
+        ],
+        "models": [
+          "mock-lab/chud-mock-1"
+        ],
+        "turns": {
+          "started": 1,
+          "succeeded": 1,
+          "failed": 0,
+          "interrupted": 0
+        },
+        "requests": 1,
+        "iterations": {
+          "ended": 1,
+          "failed": 0
+        },
+        "tools": {
+          "calls": 0,
+          "failures": 0,
+          "byName": {}
+        },
+        "retries": 0,
+        "compactions": {
+          "started": 0,
+          "ended": 0,
+          "failed": 0
+        },
+        "providerTokens": {
+          "input": 0,
+          "output": 0,
+          "reasoning": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "stepsWithUsage": 0
+        },
+        "timing": {
+          "ttftMs": {
+            "count": 1,
+            "min": 39,
+            "p50": 39,
+            "max": 39,
+            "total": 39
+          },
+          "generationMs": {
+            "count": 1,
+            "min": 54,
+            "p50": 54,
+            "max": 54,
+            "total": 54
+          },
+          "turnMs": {
+            "count": 1,
+            "min": 104,
+            "p50": 104,
+            "max": 104,
+            "total": 104
+          }
+        },
+        "estimated": {
+          "requests": 1,
+          "last": {
+            "chars": {
+              "system": 12581,
+              "tools": 13080,
+              "history": 57,
+              "toolResults": 0
+            },
+            "tokens": {
+              "system": 3146,
+              "tools": 3270,
+              "history": 15,
+              "toolResults": 0,
+              "total": 6431
+            },
+            "toolCount": 12,
+            "messageCount": 1
+          },
+          "mean": {
+            "system": 3146,
+            "tools": 3270,
+            "history": 15,
+            "toolResults": 0,
+            "total": 6431
+          },
+          "baselineMean": {
+            "system": 3146,
+            "tools": 3270,
+            "history": 15,
+            "toolResults": 0,
+            "total": 6431
+          },
+          "deferredTools": [],
+          "activatedTools": [],
+          "restoredTools": [],
+          "rejectedActivations": [],
+          "elidedResults": 0,
+          "strategyErrors": 0,
+          "fallbacks": []
+        },
+        "phases": [
+          "turn.started",
+          "step.dispatched",
+          "step.first-token",
+          "step.ended",
+          "turn.succeeded"
+        ]
+      },
+      "stderrTail": ""
+    },
+    {
+      "task": "deferred",
+      "profile": "lean",
+      "telemetryMatches": true,
+      "exitCode": 0,
+      "completed": true,
+      "wallSeconds": 1.07,
+      "requests": 2,
+      "toolCalls": 1,
+      "first": {
+        "chars": {
+          "system": 3529,
+          "tools": 7251,
+          "history": 57,
+          "toolResults": 0
+        },
+        "tokens": {
+          "system": 883,
+          "tools": 1813,
+          "history": 15,
+          "toolResults": 0,
+          "total": 2711
+        },
+        "bodyChars": 11093,
+        "toolCount": 7,
+        "toolNames": [
+          "chud_tools",
+          "edit",
+          "glob",
+          "grep",
+          "read",
+          "shell",
+          "write"
+        ],
+        "messageCount": 2
+      },
+      "last": {
+        "chars": {
+          "system": 3435,
+          "tools": 8099,
+          "history": 94,
+          "toolResults": 80
+        },
+        "tokens": {
+          "system": 859,
+          "tools": 2025,
+          "history": 24,
+          "toolResults": 20,
+          "total": 2928
+        },
+        "bodyChars": 12181,
+        "toolCount": 8,
+        "toolNames": [
+          "chud_tools",
+          "edit",
+          "glob",
+          "grep",
+          "read",
+          "shell",
+          "webfetch",
+          "write"
+        ],
+        "messageCount": 4
+      },
+      "sentTokensTotal": 5639,
+      "sentCharsTotal": 23274,
+      "runtimeReport": {
+        "sessionID": "ses_dafd26ffcffeVFJHDCmYe6Q1w9",
+        "configuredProfile": "lean",
+        "profiles": [
+          "lean"
+        ],
+        "requestedProfiles": [
+          "lean"
+        ],
+        "models": [
+          "mock-lab/chud-mock-1"
+        ],
+        "turns": {
+          "started": 1,
+          "succeeded": 1,
+          "failed": 0,
+          "interrupted": 0
+        },
+        "requests": 2,
+        "iterations": {
+          "ended": 2,
+          "failed": 0
+        },
+        "tools": {
+          "calls": 1,
+          "failures": 0,
+          "byName": {
+            "chud_tools": {
+              "calls": 1,
+              "failures": 0
+            }
+          }
+        },
+        "retries": 0,
+        "compactions": {
+          "started": 0,
+          "ended": 0,
+          "failed": 0
+        },
+        "providerTokens": {
+          "input": 0,
+          "output": 0,
+          "reasoning": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "stepsWithUsage": 0
+        },
+        "timing": {
+          "ttftMs": {
+            "count": 2,
+            "min": 11,
+            "p50": 11,
+            "max": 38,
+            "total": 49
+          },
+          "generationMs": {
+            "count": 2,
+            "min": 21,
+            "p50": 21,
+            "max": 60,
+            "total": 81
+          },
+          "turnMs": {
+            "count": 1,
+            "min": 148,
+            "p50": 148,
+            "max": 148,
+            "total": 148
+          }
+        },
+        "estimated": {
+          "requests": 2,
+          "last": {
+            "chars": {
+              "system": 3431,
+              "tools": 7395,
+              "history": 90,
+              "toolResults": 80
+            },
+            "tokens": {
+              "system": 858,
+              "tools": 1849,
+              "history": 23,
+              "toolResults": 20,
+              "total": 2750
+            },
+            "toolCount": 8,
+            "messageCount": 3
+          },
+          "mean": {
+            "system": 870,
+            "tools": 1755,
+            "history": 19,
+            "toolResults": 10,
+            "total": 2654
+          },
+          "baselineMean": {
+            "system": 3146,
+            "tools": 3270,
+            "history": 19,
+            "toolResults": 10,
+            "total": 6445
+          },
+          "deferredTools": [
+            "execute",
+            "question",
+            "skill",
+            "subagent",
+            "webfetch",
+            "websearch"
+          ],
+          "activatedTools": [
+            "webfetch"
+          ],
+          "restoredTools": [],
+          "rejectedActivations": [],
+          "elidedResults": 0,
+          "strategyErrors": 0,
+          "fallbacks": []
+        },
+        "phases": [
+          "turn.started",
+          "step.dispatched",
+          "step.first-token",
+          "tool.selected",
+          "tool.called",
+          "tool.succeeded",
+          "step.ended",
+          "step.dispatched",
+          "step.first-token",
+          "step.ended",
+          "turn.succeeded"
+        ]
+      },
+      "stderrTail": ""
+    },
+    {
+      "task": "deferred",
+      "profile": "experimental",
+      "telemetryMatches": true,
+      "exitCode": 0,
+      "completed": true,
+      "wallSeconds": 1.05,
+      "requests": 2,
+      "toolCalls": 1,
+      "first": {
+        "chars": {
+          "system": 3529,
+          "tools": 7751,
+          "history": 57,
+          "toolResults": 0
+        },
+        "tokens": {
+          "system": 883,
+          "tools": 1938,
+          "history": 15,
+          "toolResults": 0,
+          "total": 2836
+        },
+        "bodyChars": 11593,
+        "toolCount": 7,
+        "toolNames": [
+          "chud_tools",
+          "edit",
+          "glob",
+          "grep",
+          "read",
+          "shell",
+          "write"
+        ],
+        "messageCount": 2
+      },
+      "last": {
+        "chars": {
+          "system": 3435,
+          "tools": 8599,
+          "history": 94,
+          "toolResults": 80
+        },
+        "tokens": {
+          "system": 859,
+          "tools": 2150,
+          "history": 24,
+          "toolResults": 20,
+          "total": 3053
+        },
+        "bodyChars": 12681,
+        "toolCount": 8,
+        "toolNames": [
+          "chud_tools",
+          "edit",
+          "glob",
+          "grep",
+          "read",
+          "shell",
+          "webfetch",
+          "write"
+        ],
+        "messageCount": 4
+      },
+      "sentTokensTotal": 5889,
+      "sentCharsTotal": 24274,
+      "runtimeReport": {
+        "sessionID": "ses_dafd2682cffebEBiPmEOGuxXPl",
+        "configuredProfile": "experimental",
+        "profiles": [
+          "experimental"
+        ],
+        "requestedProfiles": [
+          "experimental"
+        ],
+        "models": [
+          "mock-lab/chud-mock-1"
+        ],
+        "turns": {
+          "started": 1,
+          "succeeded": 1,
+          "failed": 0,
+          "interrupted": 0
+        },
+        "requests": 2,
+        "iterations": {
+          "ended": 2,
+          "failed": 0
+        },
+        "tools": {
+          "calls": 1,
+          "failures": 0,
+          "byName": {
+            "chud_tools": {
+              "calls": 1,
+              "failures": 0
+            }
+          }
+        },
+        "retries": 0,
+        "compactions": {
+          "started": 0,
+          "ended": 0,
+          "failed": 0
+        },
+        "providerTokens": {
+          "input": 0,
+          "output": 0,
+          "reasoning": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "stepsWithUsage": 0
+        },
+        "timing": {
+          "ttftMs": {
+            "count": 2,
+            "min": 10,
+            "p50": 10,
+            "max": 38,
+            "total": 48
+          },
+          "generationMs": {
+            "count": 2,
+            "min": 21,
+            "p50": 21,
+            "max": 60,
+            "total": 81
+          },
+          "turnMs": {
+            "count": 1,
+            "min": 149,
+            "p50": 149,
+            "max": 149,
+            "total": 149
+          }
+        },
+        "estimated": {
+          "requests": 2,
+          "last": {
+            "chars": {
+              "system": 3431,
+              "tools": 7865,
+              "history": 90,
+              "toolResults": 80
+            },
+            "tokens": {
+              "system": 858,
+              "tools": 1967,
+              "history": 23,
+              "toolResults": 20,
+              "total": 2868
+            },
+            "toolCount": 8,
+            "messageCount": 3
+          },
+          "mean": {
+            "system": 870,
+            "tools": 1872,
+            "history": 19,
+            "toolResults": 10,
+            "total": 2771
+          },
+          "baselineMean": {
+            "system": 3146,
+            "tools": 3270,
+            "history": 19,
+            "toolResults": 10,
+            "total": 6445
+          },
+          "deferredTools": [
+            "execute",
+            "question",
+            "skill",
+            "subagent",
+            "webfetch",
+            "websearch"
+          ],
+          "activatedTools": [
+            "webfetch"
+          ],
+          "restoredTools": [],
+          "rejectedActivations": [],
+          "elidedResults": 0,
+          "strategyErrors": 0,
+          "fallbacks": []
+        },
+        "phases": [
+          "turn.started",
+          "step.dispatched",
+          "step.first-token",
+          "tool.selected",
+          "tool.called",
+          "tool.succeeded",
+          "step.ended",
+          "step.dispatched",
+          "step.first-token",
+          "step.ended",
+          "turn.succeeded"
+        ]
+      },
+      "stderrTail": ""
+    },
+    {
+      "task": "long",
+      "profile": "classic",
+      "telemetryMatches": true,
+      "exitCode": 0,
+      "completed": true,
+      "wallSeconds": 1.24,
+      "requests": 5,
+      "toolCalls": 4,
+      "first": {
+        "chars": {
+          "system": 12572,
+          "tools": 14142,
+          "history": 56,
+          "toolResults": 0
+        },
+        "tokens": {
+          "system": 3143,
+          "tools": 3536,
+          "history": 14,
+          "toolResults": 0,
+          "total": 6693
+        },
+        "bodyChars": 27348,
+        "toolCount": 12,
+        "toolNames": [
+          "edit",
+          "execute",
+          "glob",
+          "grep",
+          "question",
+          "read",
+          "shell",
+          "skill",
+          "subagent",
+          "webfetch",
+          "websearch",
+          "write"
+        ],
+        "messageCount": 2
+      },
+      "last": {
+        "chars": {
+          "system": 12572,
+          "tools": 14142,
+          "history": 188,
+          "toolResults": 128180
+        },
+        "tokens": {
+          "system": 3143,
+          "tools": 3536,
+          "history": 47,
+          "toolResults": 32045,
+          "total": 38771
+        },
+        "bodyChars": 158192,
+        "toolCount": 12,
+        "toolNames": [
+          "edit",
+          "execute",
+          "glob",
+          "grep",
+          "question",
+          "read",
+          "shell",
+          "skill",
+          "subagent",
+          "webfetch",
+          "websearch",
+          "write"
+        ],
+        "messageCount": 10
+      },
+      "sentTokensTotal": 113663,
+      "sentCharsTotal": 463850,
+      "runtimeReport": {
+        "sessionID": "ses_dafd2606dffeqGO3bdojt5ataK",
+        "configuredProfile": "classic",
+        "profiles": [
+          "classic"
+        ],
+        "requestedProfiles": [
+          "classic"
+        ],
+        "models": [
+          "mock-lab/chud-mock-1"
+        ],
+        "turns": {
+          "started": 1,
+          "succeeded": 1,
+          "failed": 0,
+          "interrupted": 0
+        },
+        "requests": 5,
+        "iterations": {
+          "ended": 5,
+          "failed": 0
+        },
+        "tools": {
+          "calls": 4,
+          "failures": 0,
+          "byName": {
+            "read": {
+              "calls": 4,
+              "failures": 0
+            }
+          }
+        },
+        "retries": 0,
+        "compactions": {
+          "started": 0,
+          "ended": 0,
+          "failed": 0
+        },
+        "providerTokens": {
+          "input": 0,
+          "output": 0,
+          "reasoning": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "stepsWithUsage": 0
+        },
+        "timing": {
+          "ttftMs": {
+            "count": 5,
+            "min": 10,
+            "p50": 11,
+            "max": 44,
+            "total": 89
+          },
+          "generationMs": {
+            "count": 5,
+            "min": 23,
+            "p50": 41,
+            "max": 70,
+            "total": 208
+          },
+          "turnMs": {
+            "count": 1,
+            "min": 330,
+            "p50": 330,
+            "max": 330,
+            "total": 330
+          }
+        },
+        "estimated": {
+          "requests": 5,
+          "last": {
+            "chars": {
+              "system": 12569,
+              "tools": 13080,
+              "history": 172,
+              "toolResults": 128180
+            },
+            "tokens": {
+              "system": 3143,
+              "tools": 3270,
+              "history": 43,
+              "toolResults": 32045,
+              "total": 38501
+            },
+            "toolCount": 12,
+            "messageCount": 9
+          },
+          "mean": {
+            "system": 3143,
+            "tools": 3270,
+            "history": 29,
+            "toolResults": 16023,
+            "total": 22465
+          },
+          "baselineMean": {
+            "system": 3143,
+            "tools": 3270,
+            "history": 29,
+            "toolResults": 16023,
+            "total": 22465
+          },
+          "deferredTools": [],
+          "activatedTools": [],
+          "restoredTools": [],
+          "rejectedActivations": [],
+          "elidedResults": 0,
+          "strategyErrors": 0,
+          "fallbacks": []
+        },
+        "phases": [
+          "turn.started",
+          "step.dispatched",
+          "step.first-token",
+          "tool.selected",
+          "tool.called",
+          "tool.succeeded",
+          "step.ended",
+          "step.dispatched",
+          "step.first-token",
+          "tool.selected",
+          "tool.called",
+          "tool.succeeded",
+          "step.ended",
+          "step.dispatched",
+          "step.first-token",
+          "tool.selected",
+          "tool.called",
+          "tool.succeeded",
+          "step.ended",
+          "step.dispatched",
+          "step.first-token",
+          "tool.selected",
+          "tool.called",
+          "tool.succeeded",
+          "step.ended",
+          "step.dispatched",
+          "step.first-token",
+          "step.ended",
+          "turn.succeeded"
+        ]
+      },
+      "stderrTail": ""
+    },
+    {
+      "task": "long",
+      "profile": "lean",
+      "telemetryMatches": true,
+      "exitCode": 0,
+      "completed": true,
+      "wallSeconds": 1.21,
+      "requests": 5,
+      "toolCalls": 4,
+      "first": {
+        "chars": {
+          "system": 3517,
+          "tools": 7251,
+          "history": 56,
+          "toolResults": 0
+        },
+        "tokens": {
+          "system": 880,
+          "tools": 1813,
+          "history": 14,
+          "toolResults": 0,
+          "total": 2707
+        },
+        "bodyChars": 11080,
+        "toolCount": 7,
+        "toolNames": [
+          "chud_tools",
+          "edit",
+          "glob",
+          "grep",
+          "read",
+          "shell",
+          "write"
+        ],
+        "messageCount": 2
+      },
+      "last": {
+        "chars": {
+          "system": 3517,
+          "tools": 7251,
+          "history": 188,
+          "toolResults": 128180
+        },
+        "tokens": {
+          "system": 880,
+          "tools": 1813,
+          "history": 47,
+          "toolResults": 32045,
+          "total": 34785
+        },
+        "bodyChars": 141924,
+        "toolCount": 7,
+        "toolNames": [
+          "chud_tools",
+          "edit",
+          "glob",
+          "grep",
+          "read",
+          "shell",
+          "write"
+        ],
+        "messageCount": 10
+      },
+      "sentTokensTotal": 93733,
+      "sentCharsTotal": 382510,
+      "runtimeReport": {
+        "sessionID": "ses_dafd257ffffew7MsK18FHEiiqO",
+        "configuredProfile": "lean",
+        "profiles": [
+          "lean"
+        ],
+        "requestedProfiles": [
+          "lean"
+        ],
+        "models": [
+          "mock-lab/chud-mock-1"
+        ],
+        "turns": {
+          "started": 1,
+          "succeeded": 1,
+          "failed": 0,
+          "interrupted": 0
+        },
+        "requests": 5,
+        "iterations": {
+          "ended": 5,
+          "failed": 0
+        },
+        "tools": {
+          "calls": 4,
+          "failures": 0,
+          "byName": {
+            "read": {
+              "calls": 4,
+              "failures": 0
+            }
+          }
+        },
+        "retries": 0,
+        "compactions": {
+          "started": 0,
+          "ended": 0,
+          "failed": 0
+        },
+        "providerTokens": {
+          "input": 0,
+          "output": 0,
+          "reasoning": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "stepsWithUsage": 0
+        },
+        "timing": {
+          "ttftMs": {
+            "count": 5,
+            "min": 11,
+            "p50": 12,
+            "max": 39,
+            "total": 97
+          },
+          "generationMs": {
+            "count": 5,
+            "min": 22,
+            "p50": 30,
+            "max": 62,
+            "total": 186
+          },
+          "turnMs": {
+            "count": 1,
+            "min": 313,
+            "p50": 313,
+            "max": 313,
+            "total": 313
+          }
+        },
+        "estimated": {
+          "requests": 5,
+          "last": {
+            "chars": {
+              "system": 3513,
+              "tools": 6638,
+              "history": 172,
+              "toolResults": 128180
+            },
+            "tokens": {
+              "system": 879,
+              "tools": 1660,
+              "history": 43,
+              "toolResults": 32045,
+              "total": 34627
+            },
+            "toolCount": 7,
+            "messageCount": 9
+          },
+          "mean": {
+            "system": 879,
+            "tools": 1660,
+            "history": 29,
+            "toolResults": 16023,
+            "total": 18591
+          },
+          "baselineMean": {
+            "system": 3143,
+            "tools": 3270,
+            "history": 29,
+            "toolResults": 16023,
+            "total": 22465
+          },
+          "deferredTools": [
+            "execute",
+            "question",
+            "skill",
+            "subagent",
+            "webfetch",
+            "websearch"
+          ],
+          "activatedTools": [],
+          "restoredTools": [],
+          "rejectedActivations": [],
+          "elidedResults": 0,
+          "strategyErrors": 0,
+          "fallbacks": []
+        },
+        "phases": [
+          "turn.started",
+          "step.dispatched",
+          "step.first-token",
+          "tool.selected",
+          "tool.called",
+          "tool.succeeded",
+          "step.ended",
+          "step.dispatched",
+          "step.first-token",
+          "tool.selected",
+          "tool.called",
+          "tool.succeeded",
+          "step.ended",
+          "step.dispatched",
+          "step.first-token",
+          "tool.selected",
+          "tool.called",
+          "tool.succeeded",
+          "step.ended",
+          "step.dispatched",
+          "step.first-token",
+          "tool.selected",
+          "tool.called",
+          "tool.succeeded",
+          "step.ended",
+          "step.dispatched",
+          "step.first-token",
+          "step.ended",
+          "turn.succeeded"
+        ]
+      },
+      "stderrTail": ""
+    },
+    {
+      "task": "long",
+      "profile": "experimental",
+      "telemetryMatches": true,
+      "exitCode": 0,
+      "completed": true,
+      "wallSeconds": 1.21,
+      "requests": 5,
+      "toolCalls": 4,
+      "first": {
+        "chars": {
+          "system": 3517,
+          "tools": 7751,
+          "history": 56,
+          "toolResults": 0
+        },
+        "tokens": {
+          "system": 880,
+          "tools": 1938,
+          "history": 14,
+          "toolResults": 0,
+          "total": 2832
+        },
+        "bodyChars": 11580,
+        "toolCount": 7,
+        "toolNames": [
+          "chud_tools",
+          "edit",
+          "glob",
+          "grep",
+          "read",
+          "shell",
+          "write"
+        ],
+        "messageCount": 2
+      },
+      "last": {
+        "chars": {
+          "system": 3517,
+          "tools": 7751,
+          "history": 188,
+          "toolResults": 64730
+        },
+        "tokens": {
+          "system": 880,
+          "tools": 1938,
+          "history": 47,
+          "toolResults": 16183,
+          "total": 19048
+        },
+        "bodyChars": 78140,
+        "toolCount": 7,
+        "toolNames": [
+          "chud_tools",
+          "edit",
+          "glob",
+          "grep",
+          "read",
+          "shell",
+          "write"
+        ],
+        "messageCount": 10
+      },
+      "sentTokensTotal": 62634,
+      "sentCharsTotal": 256442,
+      "runtimeReport": {
+        "sessionID": "ses_dafd24faaffe1WO4gTcScT1enN",
+        "configuredProfile": "experimental",
+        "profiles": [
+          "experimental"
+        ],
+        "requestedProfiles": [
+          "experimental"
+        ],
+        "models": [
+          "mock-lab/chud-mock-1"
+        ],
+        "turns": {
+          "started": 1,
+          "succeeded": 1,
+          "failed": 0,
+          "interrupted": 0
+        },
+        "requests": 5,
+        "iterations": {
+          "ended": 5,
+          "failed": 0
+        },
+        "tools": {
+          "calls": 4,
+          "failures": 0,
+          "byName": {
+            "read": {
+              "calls": 4,
+              "failures": 0
+            }
+          }
+        },
+        "retries": 0,
+        "compactions": {
+          "started": 0,
+          "ended": 0,
+          "failed": 0
+        },
+        "providerTokens": {
+          "input": 0,
+          "output": 0,
+          "reasoning": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "stepsWithUsage": 0
+        },
+        "timing": {
+          "ttftMs": {
+            "count": 5,
+            "min": 11,
+            "p50": 11,
+            "max": 39,
+            "total": 84
+          },
+          "generationMs": {
+            "count": 5,
+            "min": 23,
+            "p50": 32,
+            "max": 62,
+            "total": 189
+          },
+          "turnMs": {
+            "count": 1,
+            "min": 317,
+            "p50": 317,
+            "max": 317,
+            "total": 317
+          }
+        },
+        "estimated": {
+          "requests": 5,
+          "last": {
+            "chars": {
+              "system": 3513,
+              "tools": 7108,
+              "history": 172,
+              "toolResults": 64730
+            },
+            "tokens": {
+              "system": 879,
+              "tools": 1777,
+              "history": 43,
+              "toolResults": 16183,
+              "total": 18882
+            },
+            "toolCount": 7,
+            "messageCount": 9
+          },
+          "mean": {
+            "system": 879,
+            "tools": 1777,
+            "history": 29,
+            "toolResults": 9678,
+            "total": 12363
+          },
+          "baselineMean": {
+            "system": 3143,
+            "tools": 3270,
+            "history": 29,
+            "toolResults": 16023,
+            "total": 22465
+          },
+          "deferredTools": [
+            "execute",
+            "question",
+            "skill",
+            "subagent",
+            "webfetch",
+            "websearch"
+          ],
+          "activatedTools": [],
+          "restoredTools": [],
+          "rejectedActivations": [],
+          "elidedResults": 4,
+          "strategyErrors": 0,
+          "fallbacks": []
+        },
+        "phases": [
+          "turn.started",
+          "step.dispatched",
+          "step.first-token",
+          "tool.selected",
+          "tool.called",
+          "tool.succeeded",
+          "step.ended",
+          "step.dispatched",
+          "step.first-token",
+          "tool.selected",
+          "tool.called",
+          "tool.succeeded",
+          "step.ended",
+          "step.dispatched",
+          "step.first-token",
+          "tool.selected",
+          "tool.called",
+          "tool.succeeded",
+          "step.ended",
+          "step.dispatched",
+          "step.first-token",
+          "tool.selected",
+          "tool.called",
+          "tool.succeeded",
+          "step.ended",
+          "step.dispatched",
+          "step.first-token",
+          "step.ended",
+          "turn.succeeded"
+        ]
+      },
+      "stderrTail": ""
+    }
+  ],
+  "classicParity": []
+}

@@ -1,0 +1,28 @@
+{
+  "name": "@opencode/ui",
+  "version": "0.2.0",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kvalmr/chud-code.git",
+    "directory": "packages/ui"
+  },
+  "exports": {
+    "./package.json": "./package.json",
+    "./audio/*": "./src/assets/audio/*",
+    "./icons/catalog": "./src/icons/catalog.ts"
+  },
+  "scripts": {
+    "typecheck": "bun check --no-script",
+    "typecheck:tsc": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@tsconfig/bun": "catalog:",
+    "@types/bun": "catalog:",
+    "@typescript/native": "catalog:"
+  },
+  "dependencies": {},
+  "private": true,
+  "description": "Chud Code terminal attention sounds and plugin icon-name compatibility catalog"
+}

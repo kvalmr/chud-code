@@ -1,0 +1,1104 @@
+# Source-lineage contributors
+
+Chud Code derives from OpenCode. The following author names are preserved from the upstream Git history through `ebb8e752` (v2.4.4); inclusion does not imply endorsement of Chud Code. The complete upstream history remains available from the original OpenCode repository.
+
+- Aiden Cline
+- opencode-agent[bot]
+- Kit Langton
+- Dax Raad
+- Adam
+- Luke Parker
+- Frank
+- GitHub Action
+- David Hill
+- opencode
+- Dax
+- James Long
+- Brendan Allan
+- Shoubhit Dash
+- Jay V
+- adamdottv
+- usrnk1
+- Simon Klee
+- adamelmore
+- Aarav Sareen
+- Jack
+- Filip
+- Github Action
+- Kujtim Hoxha
+- adamdotdevin
+- OpeOginni
+- Sebastian
+- Victor Navarro
+- Filip Hejmowski
+- Sebastian Herrlinger
+- Ariane Emory
+- Daniel Polito
+- DS
+- Dan Smolsky
+- Ryan Vogel
+- Vladimir Glafirov
+- github-actions[bot]
+- Timo Clasen
+- victor
+- Jérôme Benoit
+- Matt Silverlock
+- Caleb Norton
+- vimtor
+- Haris Gušić
+- Tommy D. Rossi
+- opencodejr[bot]
+- Adam Hearn
+- Alex Yaroshuk
+- Rahul A Mistry
+- Jay
+- Yihui Khuu
+- Shantur Rathore
+- Spoon
+- Goni Zahavy
+- vprdev
+- Mani Sundararajan
+- Noam Bressler
+- Gianmarco
+- spoons-and-mirrors
+- zerone0x
+- Ravi Kumar
+- Daniel Chen
+- Devin Griffin
+- Dustin Deus
+- Ed Zynda
+- Yordis Prieto
+- ja
+- Aaron Iker
+- shuv
+- Idris Gadi
+- Rohan Godha
+- Tom
+- rari404
+- Chris Yang
+- Eric Guo
+- Ludvig Rask
+- 黑墨水鱼
+- Kyle Altendorf
+- Stefan Avram
+- Connor Adams
+- Daniel Sauer
+- Didier Durand
+- Dominik Engelhardt
+- Jun
+- Major Hayden
+- Mike Wallio
+- Nalin Singh
+- Rohan Mukherjee
+- YeonGyu-Kim
+- phantomreactor
+- Adi Yeroslav
+- Akshar Patel
+- Albert O'Shea
+- Albin Groen
+- Andrew Pashynnyk
+- André Cruz
+- Burak Yigit Kaya
+- DNGriffin
+- James Murdza
+- Joseph Campuzano
+- Leonidas
+- Paolo Ricciuti
+- Rafi Khardalian
+- Rhys Sullivan
+- Saatvik Arya
+- Sachnun
+- Tyler Gannon
+- Walter
+- Zeke Sikelianos
+- dpuyosa
+- ryanwyler
+- zWing
+- Adam Spiers
+- Adictya
+- Andrew Thal
+- Anton Volkov
+- Bernat Pericàs
+- Brendonovich
+- Cas
+- Christian Stewart
+- CodinCat
+- Dillon Mulroy
+- Gal Schlezinger
+- Giuseppe Rota
+- Jason Quense
+- Jensen
+- Jeon Suyeol
+- Joscha Götzer
+- Justas Raudonius
+- Justin Vogt
+- Kenny
+- LukeParkerDev
+- MC
+- Maharshi Patel
+- Patrick Schiel
+- Polo123456789
+- ReStranger
+- Ronan Kearns
+- Shane Bishop
+- Shpetim
+- Steffen Deusch
+- Stephen Collings
+- kcrommett
+- mridul
+- thdxr
+- Adam Hosker
+- Ayush Thakur
+- Ben Vargas
+- Bence Ferdinandy
+- Christopher Tso
+- Dmitriy Kovalenko
+- Edin
+- Erik Demaine
+- Fuad
+- Guofang.Tang
+- Hieu Nguyen
+- Ivan Starkov
+- Jaga Santagostino
+- Jake Nelson
+- Jeremy Osih
+- Johannes Loher
+- John Henry Rudden
+- Josh
+- Kagura
+- Karan Handa
+- Khang Ha (Kelvin)
+- Koichi Nakayamada
+- Lekë Dobruna
+- M. Adel Alhashemi
+- Mathias Beugnon
+- Matt Gillard
+- Max Kong
+- Melih Mucuk
+- Michael Hart
+- Milosz Jankiewicz
+- Mohammad Alhashemi
+- Musa
+- Márk Magyar
+- NN708
+- Nate Williams
+- Nicholas Hamilton
+- Pierre B.
+- R44VC0RP
+- Rahul Mishra
+- Ryan Skidmore
+- Sam Huckaby
+- Sercan Sagman
+- Stephen Murray
+- Thomas Meire
+- Valerio Di Maggio
+- Wendell Misiedjan
+- Youssef Achy
+- Ytzhak
+- Yuku Kotani
+- Zack Jackson
+- Zeno Jiricek
+- argszero
+- lif
+- luo jiyin
+- processtrader
+- ry2009
+- tobwen
+- usvimal
+- AJ Ka
+- ARH
+- Abdelkader Boudih
+- Alan
+- Alex
+- Almir Sarajčić
+- Alvin Johansson
+- Andre van Tonder
+- Andrew Joslin
+- Aryan "LAG" Gupta
+- Ayush Walekar
+- Baptiste Cavallo
+- Cameron
+- Charlie Gleason
+- Colby Gilbert
+- Cole Leavitt
+- Dalton Alexandre
+- Dan Lapid
+- Daniel Gray
+- Daniel M Brasil
+- Daniel Olowoniyi
+- Daniel Vélez
+- Deven Navani
+- Dmitry Nefedov
+- Dmytro Yankovskyi
+- Dorian Karter
+- Eduard Voiculescu
+- Err
+- Felix Sanchez
+- Feng Wang
+- Frank Denis
+- Frederik
+- Ganesh
+- Garrett Ladley
+- GitMurf
+- Grant Martin
+- Greg Pstrucha
+- Grégoire Morpain
+- Hona
+- Hunter Casten
+- Ivan Pantic
+- Jaaneek
+- Jacob Hands
+- Jan-Niklas W.
+- Jason Cheatham
+- JasonH
+- Jeremy Mack
+- Jinhyeok Lee
+- Joe Harrison
+- Joe Schmitt
+- Joel Hooks
+- John Connor
+- Jon Redeker
+- Josh Thomas
+- Juhani Pelli
+- Julian Coy
+- Liyang Zhu
+- Lubos
+- Luca Barbato
+- Lucas Kim
+- Luiz Guilherme D'Abruzzo Pereira
+- Mariam Jabara
+- Mariano Uvalle
+- Martin Palma
+- MartinWie
+- Matthew Feroz
+- Matthias Reso
+- Michael Dwan
+- Michael Hanson
+- Michael Yochpaz
+- Nathan Thomas
+- Nathan Thomassin
+- Netanel Draiman
+- Nick
+- Nicolai van der Smagt
+- Niu Shuai
+- Nolan Darilek
+- Osinachi Okpara
+- Pierre Berube
+- Pirro Zani
+- Pranshu Raj
+- Qio
+- RAMA
+- Rami Chowdhury
+- René
+- Ricardo Valero de la Rosa
+- Ruben De Smet
+- Ryan Miville
+- Ryan Winchester
+- SKY ZHAO
+- Salam Elbilig
+- Sewer.
+- Shawn
+- Sherlock Holmes
+- Shintaro Jokagi
+- Shubh Porwal
+- Silvio Ney
+- Slone
+- Steven T. Cramer
+- Stibbs
+- TheGoddessInari
+- Thierry Delafontaine
+- U Cirello
+- Ulises Jeremias
+- Viktor Nagy
+- Vlad Temian
+- Yuxin Dong
+- Zach Bruggeman
+- Zeldris
+- arc-source-coder
+- ben
+- bhaktatejas922
+- cmdr-chara
+- dbpolito
+- denesbeck
+- frankdierolf
+- franlol
+- geril07
+- ikeda-tomoya-swx
+- iwauo
+- justfortheloveof
+- madflow
+- mineo
+- neavo
+- oribi
+- rekram1-node
+- shekohex
+- shivam kr  chaudhary
+- smagnuso
+- starptech
+- terakael
+- xin zhuang
+- xu0o0
+- ⌞L⌝
+- 陆奕丞
+- 0
+- 07akioni
+- 1XD
+- 21pounder
+- 4rcadia
+- AB
+- ANIRUDDHA ADAK
+- ANSH SINGH
+- Aaron Zhu
+- Abdi Ibrahim
+- Abdul Rahman ArM
+- Abhishek Keshri
+- AbigailJixiangyuyu
+- Abílio Costa
+- AdJIa
+- Adem Ghalleb
+- Aditya Mathur
+- Aditya Sethi
+- Adán
+- Affaan Mustafa
+- Affan Ali
+- Ahmed Mansour
+- Akinfolami Akin-Alamu
+- Alain Schlesser
+- Alan Pogrebinschi
+- Albert Ilagan
+- Alberto Fanton
+- Alberto Valverde
+- Alejandro Chinchilla
+- Aleksandr Bagatka
+- Aleksandr Lossenko
+- Alex Carpenter
+- Alex Knight
+- Alex Sadleir
+- Alexander Abramov
+- Alexander Drottsgård
+- Alexandre Reyes Martins
+- Alice Alexandra Moore
+- Alireza Bahrami
+- Allan Hvam
+- Alper Kartkaya
+- Amadeus Demarzi
+- Aman Kalra
+- Amir Hasanbasic
+- Amy Duquette
+- Anchit Bajaj
+- Andras Lassu
+- Andrea Alberti
+- Andrea Grandi
+- Andrei Dziahel
+- Andrei Vince
+- Andrew Jazbec
+- Andrew Maguire
+- Andrew Suffield
+- Andrey Taranov
+- Anmol
+- Annie Surla
+- Annopick
+- Anthony Huang
+- Anthony Lau
+- Anthony Shew
+- Anton
+- Anzul Aqeel
+- Arif Rahman (Bolt)
+- Arindam Majumder
+- Arjun Singh
+- Armin Pašalić
+- Arthur
+- Ashutosh Kumar
+- Asmae_ELAZRAK
+- Aurelien Ribon
+- Aurélien Tollard
+- Avnish Uba
+- Axel Sarmiento Mrak
+- Aymvn
+- BB84
+- Babou
+- Bart Broere
+- Basit Mustafa
+- Ben Guthrie
+- Ben Sandbrook
+- Benjamin Bartels
+- Benjamin Oldenburg
+- Berr
+- Beryl
+- Beshoy Girgis
+- Bishal Roy
+- Bjarne Kock
+- Blake North
+- Boston Cartwright
+- Bowen Dwelle
+- Brandon
+- Brandon Julio Thenaro
+- Brandon Smith
+- Braxton Schafer
+- Brendan Duke
+- Brett Heap
+- Brian Cheung
+- Brian Clinkenbeard
+- Brinsil Elias
+- Britt
+- Bryce Ryan
+- Buck Evan
+- Call White
+- Camden Clark
+- Carl Brugger
+- Carli Samuele
+- Carlo Wood
+- Carsten Kragelund Jørgensen
+- Carter McBride
+- Cason Adams
+- CasualDeveloper
+- Cesar Garcia
+- Cestercian
+- ChangeHow
+- Charles Cooper
+- Charles David Mupende
+- Chawye Hsu
+- Cheol Kang
+- Chirag Singhal
+- Cho HyeonJong
+- Chris Covington
+- Chris Huber
+- Chris Olszewski
+- Chris Yuan
+- Christoph
+- Christopher Ochsenreither
+- Christopher Sacca
+- Chujiang
+- Ciaran McAleer
+- Clay Warren
+- Clayton
+- Cloudyan
+- Cody Rayment
+- Colin McDonnell
+- Conor O'Brien
+- Copilot
+- Corné Steenhuis
+- Corwin Marsh
+- Craig Albrecht
+- Craig Andrews
+- Craig Jellick
+- D
+- Dak Washbrook
+- Damian Barabonkov
+- Dan Brown
+- Dan McGuirk
+- Daniel Hofheinz
+- Daniel Nouri
+- Daniel Nunns
+- Daniel Rodriguez
+- Daniel Saldarriaga López
+- Daniel van Strien
+- Danil
+- Danilo Favato
+- Dante
+- Darien Kindlund
+- Darsh Patel
+- Dave Dennis
+- David Siewert
+- Denys
+- Denys Pavlov
+- Denys Rybalka
+- Derek Barrera
+- Desmond Sow
+- Devin R Leopold
+- Divanshu
+- Dmitrii
+- Dmitry Halushka
+- Dmytro Tiapukhin
+- Don Bowman
+- Donghyun Shin
+- Douglas Dennis
+- Dylan Fiedler
+- Eduardo Bellido Bellido
+- Eduardo Gomes
+- Eduardo Santos de Brito
+- ElecTwix
+- Elias
+- Emmanuel LOUISY-GABRIEL
+- Emrick
+- Eric Clemmons
+- Eric Juden
+- Eric Shirley
+- Erick Christian
+- Erik Engervall
+- Ethan Shea
+- Evgenii Kosenko
+- Eyal Cherevatsky
+- Fabian Kukuck
+- Fabio Martino
+- Farhad Omid
+- Fayçal Mitidji
+- Felipe Oduardo Sierra
+- Felipe Orlando
+- Finn763
+- Frainer Encarnación
+- Fran Zekan
+- Frankie Seabrook
+- Frédéric DE MATOS
+- Fynn
+- Fábio D. Batista
+- G36maid
+- GDR!
+- Gabriel Garrett
+- Gabriel Patzleiner
+- Game On
+- Garrett Mitchell Ladley
+- Gary Chu
+- Gautier DI FOLCO
+- George Harker
+- George Potoshin
+- Graham Bennett
+- Graham Campbell
+- Grégoire Paris
+- Guiii
+- Guilherme França
+- Guillermo Antony Cava Nuñez
+- Guorui Yu
+- Gustavo Viana
+- Guy Hartstein
+- Halil Tezcan KARABULUT
+- Hammad Shami
+- Hank Stoever
+- Harsh Mathur
+- Harsh Sharma
+- Hegyi Áron Ferenc
+- Helge Tesdal
+- Henri-Maxime Ducoulombier
+- Hosenur Rahaman
+- Hoshiumi Arata
+- Huang Qi
+- HyeokjaeLee
+- Hyeonjong
+- Ian Maurer
+- Iljo
+- Imamuzzaki Abu Salam
+- Imanol Maiztegui
+- ImmuneFOMO
+- Irish Joseph
+- Isaac Huang
+- Isaac Scarrott
+- Ismail Ghallou
+- Israel Araújo de Oliveira
+- Ivan
+- Ivan Gonzalez
+- Ivan Uhalin
+- JPFrancoia
+- Jack Bisceglia
+- JackNorris
+- Jacob
+- Jacob Bahn
+- Jacob Gillespie
+- Jacob Wolf
+- Jacopo Binosi
+- Jake
+- Jakub Kopecký
+- Jakub Matjanowski
+- James Alexander
+- James Meng
+- Jared A. Scheel
+- Jarred Sumner
+- Jase Kraft
+- Jason Kölker
+- Jason Sherron
+- Javier Aceña
+- Jean du Plessis
+- Jen Person
+- Jeong Juahn
+- Jermiah Joseph
+- Jesse
+- Jesse van der Pluijm
+- Jhin Lee
+- Jigar
+- Jimmy
+- Jkker
+- Joachim Isaksson
+- John Eismeier
+- John Mylchreest
+- Johnny
+- Joohoon Cha
+- Jordan Lee
+- Jorge Eduardo Rojas
+- Jorgen Henriksen
+- Jose Vargas
+- Joseph Hanson
+- Josh Medeski
+- Joshua
+- Joshua LaMorey-Salzmann
+- Josiah Witt
+- José Valim
+- João Pedro Munhoz Pavaneti
+- Juan Pablo Carranza Hurtado
+- Julian LaNeve
+- Julian Visser
+- Julián Díaz
+- Junseo5
+- Junying Shao
+- K Whiteside
+- Kamaal Farah
+- Kamesh Sampath
+- Kamil Jopek
+- Kaspar
+- Keath Milligan
+- Keefe Tang
+- Kenn Costales
+- Kevin
+- Kevin Dawkins
+- Kevin Flansburg
+- Kevin King
+- KevinZhou
+- King'ori Maina
+- Kirill Tregubov
+- Kiyoung Chang
+- Knut Zuidema
+- Kobi Hudson
+- Kyle Bush
+- Kyle F Butts
+- Kyle Galbraith
+- Kyle Mistele
+- Kyrylo
+- LIU Xinyu
+- Lakshya Agarwal
+- Lane Wagner
+- Lawrence Sarpong
+- Lee Tickett
+- Lenny Vaknine
+- Lev
+- Lev Smolsky
+- Liang-Shih Lin
+- Linus Schlumberger
+- Lior
+- Longlone
+- Lucas
+- Lucas (TaeYoung) Jo
+- Lucas Duailibe
+- Lucas Grzegorczyk
+- Lucio Delelis
+- Luis Felipe Cordeiro Sena
+- Lukáš Loukota
+- Luna Seemann
+- Luo Chen
+- MYMDO
+- Maciek Szczesniak
+- Maddison Hellstrom
+- Mahamed-Belkheir
+- Maik
+- Mantena Rama Raju
+- Marc Espin
+- Marcel de Vries
+- Marcio
+- Marco
+- Marcus Schiesser
+- Mark
+- Mark Huggins
+- Mark Jaquith
+- Mark McDonald
+- Martijn Baay
+- Mateusz Tymek
+- Mathews Bryan
+- Matias Insaurralde
+- Matt Cook
+- Matt H
+- Matt Robinson
+- Matt Simpson
+- Matthew Fitzpatrick
+- Matthijs Wolting
+- Max Anderson
+- Max Coplan
+- Max Leiter
+- Max Pod
+- Max Rabin
+- Max Stevens
+- Max Weinbach
+- Mert Can Demir
+- Metal Heart
+- Meysam Najafi Fard
+- Michael Banucu
+- Michael H
+- Michael Ramos
+- Michal Šlesár
+- Michał Olender
+- Mike
+- Mike English
+- Mike Harris
+- Mikhail Levchenko
+- Mikhail Wahib
+- Mikheil Berishvili
+- Miles Till
+- Min Chun Fu
+- Minung Han
+- MogamiTsuchikawa
+- Mohak S
+- Mohammad A
+- MohammadAlMasalmeh
+- Moisès Macià
+- Muhammad Mugni Hadi
+- Munawwar Firoz
+- Muzammil Khan
+- NSPC911
+- Nabs
+- Nacai
+- Nacho F. Lizaur
+- Nacho Vazquez
+- Namit
+- NatChung
+- NateSmyth
+- Nathan Anderson
+- Nathan Flurry
+- Nathan Nguyen
+- Nattawee Phantawong
+- Nazar H.
+- Neil Daquioag
+- Nhan Nguyen
+- Nicholas Hansen
+- Niels Kootstra
+- Nikhil Patel
+- Nindaleth
+- Nipuna Perera
+- NoisemakerJon
+- NourEldin Osama
+- Noè
+- Octane
+- Ola
+- Ole-Martin Bratteng
+- Oleksii Pavliuk
+- Omar Shaarawi
+- Omkar Chandorkar
+- Ondřej Súkup
+- Orca丶
+- Orlando Ascanio
+- Pablo P Varela
+- Pan Kaixin
+- Parbez
+- Parker Smith
+- Patrick Erichsen
+- Patrick Wolf
+- Paul
+- Paulo Edgar Castro
+- Peter Dave Hello
+- Peter267
+- Prashant Choudhary
+- Prince Carlo Juguilon
+- Protocol Zero
+- Qiping Li
+- Quan Ran
+- Qunhong Zeng
+- RAIT-09
+- Rafał Krzyważnia
+- Rahul Iyer
+- Rajvardhan Patil
+- Rasheed
+- Ravitez Dondeti
+- Ravshan Samandarov
+- Renato Moselli
+- RenegadeE
+- Rian van der Merwe
+- Ricardo Gonzalez
+- Rich Rauenzahn
+- Richard
+- Richard Fairthorne
+- Rico Sta. Cruz
+- Ritoban Dutta
+- Robb Currall
+- Robb Tolliver
+- Robert Douglass
+- Robert Holden
+- Robert Poschenrieder
+- Robert Schadek
+- Roberto Carvajal
+- Roberto Gongora
+- Robin Andrew
+- Robin Moser
+- Roderik van der Veer
+- Rodolfo Carvalho
+- Rohan Taneja
+- Ron Suhodrev
+- Roscoe A. Bartlett
+- Rovshan Muradov
+- Roy Bruschini
+- Rui Ferrão
+- Rustafarian Dev
+- Ryan
+- Ryan Cassidy
+- Ryan Roden-Corrent
+- Ryan Yip
+- Régis Blanc
+- Rémy Sanchez
+- SANGWOO PARK
+- SBSTN
+- SOUMITRA-SAHA
+- Saba Tchikhinashvili
+- Sadık
+- Saeed Vaziry
+- Sai
+- Sairaj
+- Sam Ottenhoff
+- Sameer Kankute
+- Samiul Islam
+- Sandip Wane
+- Sanghyuk Lee
+- Sara Kay
+- Sathyajith MC
+- Saurav M H
+- Sayeed Mahmoud
+- Scott Tolinski
+- Seashore Shi
+- Seb Duerr
+- Sebin
+- Sellers Crisp
+- Sergei Zharinov
+- Sergii Kozak
+- Sergio Garcia
+- Sergiy Dybskiy
+- Seth Carlton
+- Shanjai Raj
+- Shkumbin Hasani
+- ShoeBoom
+- Shreyas Mididoddi
+- Siddhant Choudhary
+- Simon D'Morias
+- Simon Westlin Green
+- Smit Chaudhary
+- Sondre
+- Songchao Wang
+- SpiritChen51
+- Squibid
+- Stanislas
+- Stefan
+- Steven Ao
+- Steven Martin
+- Stoufiler
+- Suad Wolgram
+- Sumit Srivastava
+- Surma
+- Swapnil Devesh
+- Thai Nguyen Hung
+- Thanh Nguyen
+- The Pangolier
+- Thiago Malek
+- Thomas Butler
+- Thomas Gormley
+- Tim
+- Tim Kleinschmidt
+- Timor
+- Tito
+- Tobias Walle
+- Tom Aylott
+- Tom Hackshaw
+- Tom Ryder
+- Tom Watkins
+- Tommy
+- Tomáš Linhart
+- Tony Worm
+- Trevor Walker
+- Trillium Smith
+- Troy Gaines
+- Tuhin Mahmud
+- Turcu Laurentiu
+- Tyler Limbach
+- Typing Turtle
+- Unies Ananda Raja
+- Utkub24
+- Uğur Murat Altıntas
+- Vadim Safonov
+- Valentin Vivaldi
+- Vasiliy Kulikov
+- Victor M. SMITH
+- Viktor Forsman
+- Vincent Bernat
+- Vinicius da Motta
+- Vladimir
+- WTLAIB
+- Wang Siyuan
+- Wankong
+- Will Marella
+- William Ricchiuti
+- William Tan
+- Wish
+- Wu Shuwen
+- YB
+- YGoetschel
+- YJG
+- Yanosh Kunsh
+- Yash Rathore
+- Yesh Yendamuri
+- Ygor Simões
+- Yhibo
+- YuY801103
+- Yufeng He
+- Yug Agarwal
+- Yukai Huang
+- Yuta URANO
+- Yuu Toriyama
+- Yuvraj Virk
+- Zak
+- Zayd Krunz
+- Zhiming Guo
+- Zhiyuan Zheng
+- Zhou Rui
+- adam jones
+- adamjhf
+- alberto
+- alcpereira
+- alexz
+- althafdemiandra
+- andrew-kramer-inno
+- andrewxt
+- aron
+- ayu
+- b0tmtl
+- b3nw
+- barış
+- bentrd
+- berce
+- bewareoftheleopard
+- bhuvankakkar
+- blacksmith-sh[bot]
+- bnema
+- bo-tato
+- carmit hershman
+- cc-bjojac
+- chenmi
+- cooooooooooode
+- cooper-oai
+- cvzakharchenko
+- danielfyhr
+- drunkpiano
+- envolution
+- ewired
+- eytans
+- fancivez
+- far-ouq
+- fgonzalezurriola
+- fihade
+- frank
+- freespace8
+- galkatz373
+- george larson
+- gitpush-gitpaid
+- gotjoshua
+- gsbain
+- holny
+- huangli
+- ideallove
+- igordertigor
+- iltenahmet
+- imduchuyyy 🐬
+- imranshaiedi-byte
+- indeep99
+- inkdust2021
+- isaac-scarrott
+- ishaksebsib
+- ismeth
+- jackarch-2
+- jaov
+- jdlms
+- jerilynzheng
+- jian
+- jinzhongjia
+- joelstucki-taulia
+- jorge g
+- jwaterwater
+- kaanmertkoc
+- kamkm
+- karta0807913
+- kavin
+- kehanzhang
+- kenryu42
+- kernel-oops
+- kikuchan
+- kil-penguin
+- knp-sap
+- legao
+- lemon
+- lenstr
+- maple
+- matvey
+- max tomashevsky
+- mayamika
+- mgrachten
+- mlimarenko
+- mohammad
+- monke-yo
+- msvechla
+- municorn
+- neolooong
+- neriousy
+- niba
+- nitishxyz
+- nuno maduro
+- nv-kasikritc
+- nv-nedelman-1
+- outside.observer
+- pancake
+- paulclou
+- pcadena-lila
+- plyght
+- projectArtur
+- qunqin
+- rahul
+- rasdani
+- ravshansbox
+- rektide
+- rienkim
+- rmoriz
+- rosmur
+- runvip
+- ryan.h.park
+- samcornor
+- santigc6
+- scarf
+- secretninjaman
+- seilk
+- seridescent
+- shafdev
+- shamil2
+- shirukai
+- sonsulee
+- spark4862
+- spoj
+- sredfern
+- steez
+- strager
+- szymon
+- tan
+- tctev
+- terry-an-investor
+- thakrarsagar
+- theVinchi
+- theavgjojo
+- twinkle
+- tyrellshawn
+- ualtinok
+- uyencss
+- vaur94
+- vynn
+- webwww123
+- weiconghe
+- wid4t
+- wienans
+- wsx99outlook
+- xdagiz
+- xiantang
+- xiaojie.zj
+- xinxin
+- xjh
+- yangguan-xue
+- yash
+- ykswang
+- İbrahim Hakkı Ergin
+- Łukasz Gładysz
+- 严浩
+- 冯基魁
+- 卫斯李
+- 大猫子
+- 日常无语的无语者
+- 犬夢
+- 阿坤
+- 𝓛𝓲𝓽𝓽𝓵𝓮 𝓕𝓻𝓪𝓷𝓴
+
+Chud Code is developed by kvalmr, with assistance from AI coding agents (Claude, Codex and Gemini). See NOTICE for provenance and licensing.

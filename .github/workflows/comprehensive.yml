@@ -1,0 +1,20 @@
+name: Chud Code comprehensive tests
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test-all:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6
+        with:
+          bun-version: 1.4.4
+      - run: bun install --frozen-lockfile
+      # Every workspace's full suite. Some tests need network access (tree-sitter grammar downloads) or a free
+      # 127.0.0.1:8080 (GitLab OAuth callback); see TESTING.md.
+      - run: bun run test:all

@@ -1,0 +1,11 @@
+node_modules
+dist
+ts-dist
+.turbo
+.cache
+release-artifacts
+packages/client/src/promise/generated/
+packages/client/src/effect/generated/
+packages/client/src/effect/api/
+packages/core/src/plugin/skill/opencode/
+packages/ai/test/fixtures/recordings/
